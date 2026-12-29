@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YANIS - Mon Site</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #090979, #00d4ff);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 75px;
+            letter-spacing: 10px;
+            text-shadow: 0 0 20px #00ffff;
+            animation: bouger 2s infinite alternate;
+        }
+
+        p {
+            font-size: 22px;
+            margin: 20px;
+        }
+
+        button {
+            padding: 15px 35px;
+            border: none;
+            border-radius: 30px;
+            background: white;
+            color: #090979;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #00ffff;
+            transform: scale(1.1);
+        }
+
+        footer {
+            position: absolute;
+            bottom: 20px;
+            font-size: 14px;
+        }
+
+        @keyframes bouger {
+            from {
+                transform: scale(1);
+            }
+            to {
+                transform: scale(1.1);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>YANIS</h1>
+
+    <p>Bienvenue sur mon site personnel !</p>
+
+    <p>?? Créativité • Passion • Ambition ??</p>
+
+    <button onclick="message()">
+        Clique ici
+    </button>
+
+    <footer>
+        © 2026 - Site officiel de YANIS
+    </footer>
+
+    <script>
+        function message() {
+            alert("Bienvenue dans le monde de YANIS ! ????");
+        }
+    </script>
+
+</body>
+</html>
+
+
+
+
+
+
